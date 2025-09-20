@@ -1,6 +1,6 @@
 ---
 resources:
-  - https://raw.githubusercontent.com/argoproj/argo-cd/refs/tags/v2.14.5/manifests/install.yaml
+  - https://raw.githubusercontent.com/argoproj/argo-cd/v3.1.9/manifests/install.yaml
   - ingress-route.yaml
 
 namespace: argocd
