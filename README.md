@@ -1,6 +1,6 @@
-# A local deployment of ArgoCD for learning purposes
+# A local deployment of Argo CD for learning purposes
 
-Run an ArgoCD instance on a local [k3d][] Kubernetes cluster on your laptop!
+Run an [Argo CD][] instance on a local [k3d][] Kubernetes cluster on your laptop!
 
 
 ## Requirements
@@ -47,11 +47,11 @@ Verify that the Kubernetes cluster is up and running:
     k3d-argocd-sandbox-agent-3    Ready    <none>                 68s   v1.31.6+k3s1
     k3d-argocd-sandbox-server-0   Ready    control-plane,master   70s   v1.31.6+k3s1
 
-Install ArgoCD itself:
+Install Argo CD itself:
 
     ./argocd/bootstrap
 
-Verify that all ArgoCD pods are running and ready:
+Verify that all Argo CD pods are running and ready:
 
     $ kubectl -n argocd get pods
     NAME                                                READY   STATUS    RESTARTS   AGE
@@ -63,7 +63,7 @@ Verify that all ArgoCD pods are running and ready:
     argocd-repo-server-857c64f889-j88fl                 1/1     Running   0          43s
     argocd-server-575695cfc6-mb9kz                      1/1     Running   0          43s
 
-At this point you should be able to access the ArgoCD UI at https://argocd.127.0.2.11.nip.io
+At this point you should be able to access the Argo CD UI at https://argocd.127.0.2.11.nip.io
 
 
 ## Destroying the cluster
@@ -73,6 +73,7 @@ Run the `cluster/teardown` script:
     ./cluster/teardown
 
 
+[Argo CD]: https://github.com/argoproj/argo-cd
 [Nix]: https://nixos.org
 [k3d]: https://k3d.io
 [kubectl]: https://kubernetes.io/docs/tasks/tools/#kubectl
